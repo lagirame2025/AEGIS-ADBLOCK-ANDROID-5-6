@@ -12973,6 +12973,9 @@ indogamers.com##.display__banner
 indomerdeka.com##.navbar-main-ads
 indonesiana.id##.fix-bottom
 indonesiana.id,tempo.co##.bannerhead
+indonesianow.co##.box-ads-new--container
+indonesianow.co##.py-4.text-center
+indonesianow.co##div.py-6.justify-center.w-full.flex
 indonesians.id##.ads__horizontal
 indonesians.id##.ads__tower
 indonesians.id,jmnews.id,pojoksatu.id##.ads__top
